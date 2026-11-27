@@ -27,6 +27,9 @@ python3 -I tools/install/halo3_setup.py /path/to/Halo3.iso
 # Build the host-side ReXGlue code generator and XEX tools.
 tools/build_host_linux.sh
 
+# Build the Switch NVK/Vulkan SDK used by the cross-compile.
+tools/build_mesa_linux.sh
+
 # Generate Halo 3's PowerPC C++ from your local default.xex.
 bash halo3/codegen.sh
 
