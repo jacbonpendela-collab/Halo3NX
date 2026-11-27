@@ -1,0 +1,11 @@
+# Halo 3 Xbox 360 retail disc (original default.xex) for the ReXGlue SDK bundled with MW2NX.
+# All paths are relative to this file. The actual XEX is extracted locally to ../work/halo3.
+[project]
+name = "halo3"
+sdk_version = "0.10.0"
+game_root = "../work/halo3"
+
+[entrypoint]
+file_path = "../work/halo3/default.xex"
+out_directory_path = "generated/default"
+includes = ["overrides.toml", "gaps.toml"]
