@@ -1,0 +1,4 @@
+# Halo 3-specific uncovered-code declarations.
+#
+# Populate from ReXGlue's codegen diagnostics and analysis of the matching
+# default.xex. Do not copy MW2 addresses or gap declarations into this file.
