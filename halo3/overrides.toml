@@ -1,0 +1,5 @@
+# Halo 3-specific ReXGlue codegen overrides.
+#
+# Keep this file empty until the first codegen run identifies a concrete
+# function-boundary, branch, jump-table, or register-analysis problem.
+# Every added override must include a comment with the evidence used.
