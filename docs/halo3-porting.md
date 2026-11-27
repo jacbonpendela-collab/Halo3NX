@@ -30,8 +30,9 @@ The preparation tool extracts the user's ISO to `work/halo3/` and checks the exe
 
 1. `tools/install/halo3_setup.py` extracts the user's ISO and validates `default.xex`.
 2. `tools/build_host_linux.sh` builds the host ReXGlue code generator.
-3. `halo3/codegen.sh` generates C++ under the ignored `halo3/generated/default/` folder.
-4. `halo3/build_switch.sh` cross-compiles a development NRO using the Switch toolchain and stock Xenos GPU plugin.
+3. `tools/build_mesa_linux.sh` builds the Switch NVK/Vulkan SDK consumed by the cross-compile.
+4. `halo3/codegen.sh` generates C++ and the ignored ReXGlue CMake glue under `halo3/generated/`.
+5. `halo3/build_switch.sh` cross-compiles a development NRO using the Switch toolchain and stock Xenos GPU plugin.
 
 The codegen config currently has empty manual overrides and gap declarations. The first run is expected to reveal analysis gaps, unresolved branches, or missing runtime imports; those reports must be resolved from the actual output, not guessed in advance.
 
